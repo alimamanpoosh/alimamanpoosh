@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="title description">
+  <title id="title">Ali Mamanpoosh</title>
+  <desc id="description">AI research in vision, language, and trustworthy systems.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101a32" />
+      <stop offset="0.58" stop-color="#122a3a" />
+      <stop offset="1" stop-color="#0b1727" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#58dfd0" />
+      <stop offset="1" stop-color="#69a9ff" />
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#a7c6d8" stroke-opacity="0.07" stroke-width="1" />
+    </pattern>
+  </defs>
+  <rect width="1280" height="320" rx="18" fill="url(#background)" />
+  <rect width="1280" height="320" rx="18" fill="url(#grid)" />
+  <path d="M0 250C230 215 400 290 635 249S1060 212 1280 265V320H0Z" fill="#071322" opacity="0.55" />
+  <rect x="62" y="61" width="48" height="5" rx="2.5" fill="url(#accent)" />
+  <text x="62" y="137" fill="#f4f8ff" font-family="Arial, Helvetica, sans-serif" font-size="57" font-weight="700" letter-spacing="0.3">Ali Mamanpoosh</text>
+  <text x="64" y="183" fill="#82dedb" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="600">AI Researcher</text>
+  <text x="64" y="227" fill="#c8d6e4" font-family="Arial, Helvetica, sans-serif" font-size="20">Vision-Language  ·  Privacy-Aware NLP  ·  Knowledge Graphs</text>
+  <rect x="1018" y="76" width="122" height="94" rx="13" fill="none" stroke="#87d6e0" stroke-opacity="0.68" stroke-width="2" />
+  <path d="M1034 149L1063 119L1085 137L1110 105L1126 123" fill="none" stroke="#58dfd0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="1110" cy="105" r="5" fill="#58dfd0" />
+  <rect x="1088" y="147" width="127" height="98" rx="13" fill="#122a3a" stroke="#83b8ed" stroke-opacity="0.72" stroke-width="2" />
+  <path d="M1105 175H1163M1105 193H1195M1105 211H1178" fill="none" stroke="#a7c4df" stroke-width="4" stroke-linecap="round" />
+  <circle cx="1174" cy="74" r="9" fill="#69a9ff" />
+  <circle cx="1234" cy="129" r="7" fill="#58dfd0" />
+  <circle cx="1230" cy="215" r="8" fill="#69a9ff" />
+  <path d="M1135 102L1165 79M1209 142L1228 132M1215 214L1222 214" fill="none" stroke="#80bfe1" stroke-opacity="0.52" stroke-width="2" />
+</svg>
