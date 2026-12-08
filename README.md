@@ -14,7 +14,7 @@
 
 I'm **Ali Mamanpoosh**, an AI researcher working across vision-language reasoning, natural language processing, and privacy-aware language systems. I build benchmarks and evaluation pipelines that make model behavior easier to study, and I enjoy turning research ideas into reproducible tools.
 
-I earned my B.Sc. in Computer Engineering from the **University of Isfahan** in 2025 and am an incoming M.Sc. student in Computer Science at the **University of Milan**. I collaborate with **Wageningen University & Research** on extracting knowledge graphs directly from scientific visualizations with vision-language models. I've also served as a teaching assistant for NLP, AI, and core computer science courses.
+I earned my B.Sc. in Computer Engineering from the **University of Isfahan** in 2025. I collaborate with **Wageningen University & Research** on extracting knowledge graphs directly from scientific visualizations with vision-language models. I've also served as a teaching assistant for NLP, AI, and core computer science courses.
 
 ## Research focus
 
