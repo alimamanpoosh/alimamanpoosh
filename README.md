@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://alimamanpoosh.github.io/">Website</a> ·
   <a href="https://alimamanpoosh.github.io/files/Ali_Mamanpoosh_CV.pdf">CV</a> ·
-  <a href="https://aclanthology.org/people/ali-mamanpoosh/unverified/">Publications</a> ·
+  <a href="https://scholar.google.com/citations?user=HLO3NIsAAAAJ&amp;hl=en">Publications</a> ·
   <a href="https://huggingface.co/AliMnp">Hugging Face</a> ·
   <a href="mailto:ali.mamanpoosh2002@gmail.com">Email</a>
 </p>
